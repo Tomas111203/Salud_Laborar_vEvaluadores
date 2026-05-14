@@ -1,0 +1,115 @@
+/* Colores institucionales UAA */
+:root {
+    --uaa-blue: #092660;
+    --uaa-gold: #FFD700;
+    --uaa-light-blue: #e6f0ff;
+    --uaa-dark-blue: #071d4d;
+}
+
+/* Fondo de la página */
+body.bg-light-blue {
+    background-color: var(--uaa-light-blue);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+}
+
+/* El container NO tiene flex, solo crece */
+body.bg-light-blue > .container {
+    flex: 1;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+/* Tarjeta de login */
+.card.border-uaa {
+    border: 2px solid var(--uaa-blue);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Encabezado de la tarjeta */
+.card-header.uaa-header {
+    background-color: var(--uaa-blue);
+    color: white;
+    border-bottom: 3px solid var(--uaa-gold);
+}
+
+/* Título */
+.card-header h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Botón principal */
+.btn-uaa-primary {
+    background-color: var(--uaa-blue);
+    border-color: var(--uaa-blue);
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-uaa-primary:hover {
+    background-color: var(--uaa-dark-blue);
+    border-color: var(--uaa-dark-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-uaa-primary:active {
+    transform: translateY(0);
+}
+
+/* Campos de formulario */
+.form-control {
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--uaa-blue);
+    box-shadow: 0 0 0 0.25rem rgba(9, 38, 96, 0.25);
+}
+
+/* Etiquetas */
+.form-label {
+    color: var(--uaa-blue);
+    font-size: 1.1rem;
+}
+
+/* Footer */
+.contact-footer {
+    width: 100%;
+    padding: 20px 15px;
+    background-color: var(--uaa-light-blue);
+    /*border-top: 2px solid var(--uaa-blue);*/
+    font-size: 0.9rem;
+    color: var(--uaa-blue);
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .card-header h2 {
+        font-size: 1.5rem;
+    }
+    .login-container {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header h2 {
+        font-size: 1.3rem;
+    }
+    .form-label {
+        font-size: 1rem;
+    }
+    .btn-uaa-primary, .form-control {
+        padding: 0.75rem;
+    }
+}

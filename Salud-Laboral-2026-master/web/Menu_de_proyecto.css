@@ -1,0 +1,111 @@
+/* Colores institucionales UAA */
+:root {
+    --uaa-blue: #092660;
+    --uaa-gold: #FFD700;
+    --uaa-light: #f8f9fa;
+    --uaa-light-blue: #e6f0ff; /* Nuevo color de fondo claro */
+}
+
+/* Fondo del menú */
+.menu-container {
+    background-color: var(--uaa-light-blue);
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover para el contenedor completo */
+
+
+/* Encabezado destacado */
+.card-header.uaa-header {
+    background-color: white;
+    border-bottom: 3px solid var(--uaa-gold);
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+
+
+.menu-title {
+    color: var(--uaa-blue);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+
+/* Botones principales - Mantenemos tu animación favorita */
+.btn-uaa-primary {
+    background-color: var(--uaa-blue);
+    border-color: var(--uaa-blue);
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-uaa-primary:hover {
+    background-color: #071d4d;
+    border-color: #071d4d;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Efecto al hacer clic (mantenido) */
+.btn-uaa-primary:active {
+    transform: translateY(0);
+}
+
+/* Footer de copyright - CORREGIDO A LA DERECHA */
+.copyright-footer {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-top-left-radius: 5px;
+    z-index: 1000;
+}
+
+.copyright-text {
+    font-size: 0.8rem;
+    color: var(--uaa-blue);
+    font-weight: 500;
+}
+
+/* Responsividad */
+@media (max-width: 576px) {
+    .menu-title {
+        font-size: 1.5rem;
+    }
+    
+    .card-body {
+        padding: 1.5rem !important;
+    }
+    
+    .card-header.uaa-header {
+        padding: 1rem;
+    }
+    
+    .copyright-text {
+        font-size: 0.7rem;
+    }
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+body > .container {
+    flex: 1;
+    padding-top: 3rem;
+    padding-bottom: 0;
+}
+
+.contact-footer {
+    width: 100%;
+    padding: 20px 15px;
+    background-color: var(--uaa-light-blue);
+    font-size: 0.9rem;
+    color: var(--uaa-blue);
+}

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    
+    <!-- Servlets -->
+    <servlet>
+        <servlet-name>Cuestionario</servlet-name>
+        <servlet-class>app.Cuestionario</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ConexionBase</servlet-name>
+        <servlet-class>app.ConexionBase</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ProcesarCuestionario</servlet-name>
+        <servlet-class>app.ProcesarCuestionario</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Descargar_Datos</servlet-name>
+        <servlet-class>app.Descargar_Datos</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ConfiguradorDeAplicacion</servlet-name>
+        <servlet-class>app.ConfiguradorDeAplicacion</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Mostrar_Resultado</servlet-name>
+        <servlet-class>app.Mostrar_Resultado</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>app.LoginServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>AdminUsuarioServlet</servlet-name>
+        <servlet-class>app.AdminUsuarioServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>app.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>VerAdvertencias</servlet-name>
+        <servlet-class>app.VerAdvertencias</servlet-class>
+    </servlet>
+
+    <!-- Mapeos de Servlets -->
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>AdminUsuarioServlet</servlet-name>
+        <url-pattern>/AdminUsuarioServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Cuestionario</servlet-name>
+        <url-pattern>/Cuestionario</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ConexionBase</servlet-name>
+        <url-pattern>/ConexionBase</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ProcesarCuestionario</servlet-name>
+        <url-pattern>/ProcesarCuestionario</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Descargar_Datos</servlet-name>
+        <url-pattern>/Descargar_Datos</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ConfiguradorDeAplicacion</servlet-name>
+        <url-pattern>/ConfiguradorDeAplicacion</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Mostrar_Resultado</servlet-name>
+        <url-pattern>/Mostrar_Resultado</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>VerAdvertencias</servlet-name>
+        <url-pattern>/VerAdvertencias</url-pattern>
+    </servlet-mapping>
+
+    <!-- Configuración del Filtro (SOLO ESTO) -->
+    <filter>
+        <filter-name>AuthenticationFilter</filter-name>
+        <filter-class>app.AuthenticationFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthenticationFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <session-config>
+        <session-timeout>30</session-timeout> <!-- 30 minutos -->
+    </session-config>
+</web-app>
